@@ -1164,6 +1164,8 @@ def cint(s: NumericType | str | None, default: int = 0) -> int:
 	"""Convert to integer.
 
 	:param s: Number in string or other numeric format.
+
+	:param default: Default value if conversion fails (default 0).
 	:returns: Converted number in python integer type.
 
 	Return default if input cannot be converted to integer.
